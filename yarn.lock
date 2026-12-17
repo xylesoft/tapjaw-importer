@@ -1007,12 +1007,10 @@ agent-base@6:
   dependencies:
     debug "4"
 
-agent-base@^7.1.0:
-  version "7.1.0"
-  resolved "https://registry.yarnpkg.com/agent-base/-/agent-base-7.1.0.tgz#536802b76bc0b34aa50195eb2442276d613e3434"
-  integrity sha512-o/zjMZRhJxny7OyEF+Op8X+efiELC7k7yOjMzgfzVqOzXqkBkWI79YoTdOtsuWd5BWhAGAuOY/Xa6xpiaWXiNg==
-  dependencies:
-    debug "^4.3.4"
+agent-base@^9.0.0:
+  version "9.0.0"
+  resolved "https://registry.yarnpkg.com/agent-base/-/agent-base-9.0.0.tgz#ec9efb08314e1e75b0852d74aabf9a387f99834e"
+  integrity sha512-TQf59BsZnytt8GdJKLPfUZ54g/iaUL2OWDSFCCvMOhsHduDQxO8xC4PNeyIkVcA5KwL2phPSv0douC0fgWzmnA==
 
 ajv@^6.12.4:
   version "6.12.6"
@@ -1218,12 +1216,12 @@ available-typed-arrays@^1.0.7:
   dependencies:
     possible-typed-array-names "^1.0.0"
 
-axios-cookiejar-support@^4.0.0:
-  version "4.0.7"
-  resolved "https://registry.yarnpkg.com/axios-cookiejar-support/-/axios-cookiejar-support-4.0.7.tgz#2b92c87bda13e765c63b745f50b38dc2c21fd083"
-  integrity sha512-9vpE3y/a2l2Vs2XEJE4L2z0GWnlpJ4Xj+kDaoCtrpPfS1J3oikXBrxRJX6H62/ZcelOGe+519yW7mqXCIoPXuw==
+axios-cookiejar-support@^7.0.0:
+  version "7.0.1"
+  resolved "https://registry.yarnpkg.com/axios-cookiejar-support/-/axios-cookiejar-support-7.0.1.tgz#a23326388e9d8072386c2ba852de12db7dc03b4e"
+  integrity sha512-fjG6g7/rBjpdnvR3pB+zcqY+7a0CaHSylpg6pChCriW/mJMV7Kl6Ogqv2uuqmSK7oPysEZthQCOi6MVbu0Ro4Q==
   dependencies:
-    http-cookie-agent "^5.0.4"
+    http-cookie-agent "^9.0.0"
 
 axios@^0.36.0:
   version "0.36.0"
@@ -2961,12 +2959,12 @@ html-escaper@^2.0.0:
   resolved "https://registry.yarnpkg.com/html-escaper/-/html-escaper-2.0.2.tgz#dfd60027da36a36dfcbe236262c00a5822681453"
   integrity sha512-H2iMtd0I4Mt5eYiapRdIDjp+XzelXQ0tFE4JS7YFwFevXXMmOp9myNrUvCg0D6ws8iqkRPBfKHgbwig1SmlLfg==
 
-http-cookie-agent@^5.0.4:
-  version "5.0.4"
-  resolved "https://registry.yarnpkg.com/http-cookie-agent/-/http-cookie-agent-5.0.4.tgz#b2dd3ba44f54f5c49387baac042c00ebba1216ae"
-  integrity sha512-OtvikW69RvfyP6Lsequ0fN5R49S+8QcS9zwd58k6VSr6r57T8G29BkPdyrBcSwLq6ExLs9V+rBlfxu7gDstJag==
+http-cookie-agent@^9.0.0:
+  version "9.0.0"
+  resolved "https://registry.yarnpkg.com/http-cookie-agent/-/http-cookie-agent-9.0.0.tgz#7e729ed35bc4b1f1f8c29bde3b438dfc9c071c94"
+  integrity sha512-uZbXyZA4FEQrn1XMyCzUafQGIrM3S1vKZVL+7pKpsZxEkgexpLVnZPtBVGzMxVVOfikA55QsMaJpS6LO4R3XpA==
   dependencies:
-    agent-base "^7.1.0"
+    agent-base "^9.0.0"
 
 http-proxy-agent@^5.0.0:
   version "5.0.0"
